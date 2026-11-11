@@ -6,11 +6,11 @@ Prospective runtime terms are under review; existing documentation licenses rema
 
 **Your own AI computing environment. Free. Always.**
 
-PothOS brings a continuing ArcheAgent, memory, files, tools and workflows into a
-personal AI computing environment. Its community source-release direction is to give people
-a foundation they can study, adapt and help develop around their own lives and
-work. Start with the [product overview](https://joshops.ai/pothos), explore the
-public design, or help improve this documentation today.
+PothOS is being developed as a personal AI computing environment for continuing
+ArcheAgents, memory, files, tools and workflows. Its community source-release
+direction is to give people a foundation they can study, adapt and help develop
+around their own lives and work. Start at [Personal PothOS](https://pothos.joshops.ai),
+explore the public design, or help improve this documentation today.
 
 ## Free. Always.
 
@@ -34,8 +34,9 @@ could not anticipate.
 
 An **ArcheAgent** is a named local digital worker powered by PothOS, with
 a continuing identity and defined responsibilities. **ArcheAgents** are intended to be created and shaped
-by the people using them. The founder's own ArcheAgents and private environment remain
-private. The public project gives others a foundation for developing their own
+by the people using them. Populated profiles, private agents, credentials and
+infrastructure belong to each operator, not to the shared product defaults.
+The public project gives people a foundation for developing their own
 identities, context and ways of working. The current project purpose is described
 in the [community hub](../../POTHOS.md).
 
@@ -61,7 +62,7 @@ need visible mechanisms and evidence in each released configuration.
 The standalone release goals are:
 
 - Initialize an empty environment using the operator's own accounts and chosen
-  local engine, without the founder's credentials or private infrastructure.
+  local engine, without another operator's credentials or private infrastructure.
 - Make memory sources, retained information, corrections, export and recovery
   understandable to the person responsible for that environment.
 - Document where data is stored and which operations send it elsewhere, with
@@ -88,19 +89,14 @@ artifacts. Its connection kit contains setup material and plugin source, not the
 standalone PothOS runtime or a model installer. See
 [installation and updates](installation-and-updates.md) for current entry points.
 
+The first native beta is focused on sign-in, assistant connections, private
+continuity and shared collaboration. Its prepared Apple archive has not yet
+become a distributed customer installer. Interactive conversation and additional
+device integrations retain separate development and acceptance work.
+
 Native voice features have separate existing implementations. Their public
 privacy qualification and platform release qualification are pending. Public
 documentation will identify the behavior and limits of each qualified path.
-
-## Purpose Link
-
-[Purpose Link](https://purposelink.joshops.ai) is a separate, Houston-first
-community resource navigation project in development. Its mission is a practical example
-of the broader aim to make useful knowledge easier to reach. Future PothOS
-integration proposals must preserve each operator's authority and each tenant's
-data boundary. Usefulness and adoption across communities worldwide are
-long-term goals. Read [Purpose Link](purpose-link.md) for its separate scope and
-relationship to PothOS.
 
 ## Help shape the project now
 

@@ -28,17 +28,17 @@ charging people for PothOS and exploiting their private cognitive information.
 Prospective runtime licensing is being defined. Read the
 [current release policy](docs/pothos/community-release-policy.md).
 
-**[Open the PothOS project](https://github.com/joshuagjuarez/PothOS-by-JoshOps-AI)**
-for the mission, current release status and developer collaboration. The
-[JoshOps AI company index](https://github.com/joshuagjuarez/JoshOps-AI---Public)
-is also public. The standalone runtime source has not yet been released.
+**[Read the public PothOS documentation](docs/pothos/README.md)**
+for the design, release requirements and contribution guidance. The standalone
+runtime source and signed customer installers are still being prepared.
 
 The project welcomes local AI, continuity, privacy, voice and accessibility
 contributors. People should create their own ArcheAgents under their own control.
-My private ArcheAgents, voices, memories and environment remain private.
+Each operator's profiles, memories, credentials and devices stay within their
+own account and permissions. Maintainers' personal state is not a product default.
 
-[Developer thread](https://github.com/joshuagjuarez/PothOS-by-JoshOps-AI/issues/1) ·
-[Project website](https://joshops.ai/docs) ·
+[Public contribution issues](https://github.com/joshuagjuarez/joshuagjuarez/issues) ·
+[Open PothOS](https://pothos.joshops.ai) ·
 [Support](docs/pothos/support.md)
 
 ## Public work

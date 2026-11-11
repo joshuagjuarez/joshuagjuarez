@@ -32,9 +32,10 @@ artifacts. The connection kit contains plugin source, setup instructions and hos
 configuration examples. It does not contain the standalone native runtime,
 model weights or a model installer.
 
-Native customer packages and store distribution remain subject to their actual
-release qualification. Internal development installations are not public
-downloads.
+The first native beta is focused on sign-in, assistant connections, private
+continuity and shared collaboration. A prepared Apple archive is not a public
+customer installer. Native packages and store distribution still require their
+actual qualification; internal development installations are not public downloads.
 
 ## Independent local installations
 
