@@ -41,6 +41,10 @@ own account and permissions. Maintainers' personal state is not a product defaul
 [Open PothOS](https://pothos.joshops.ai) ·
 [Support](docs/pothos/support.md)
 
+## Open academic challenge
+
+**My hypotheses should be tested, criticized, and disproven where the evidence warrants it.** The public [cognitive sovereignty and accountable-continuity research proposition](research/OPEN-ACADEMIC-CHALLENGE-2026-11-19.md) presents falsifiable predictions, baseline comparisons, research limitations, and APA-style references. [Submit an academic challenge or prior-art critique](https://github.com/joshuagjuarez/joshuagjuarez/issues/2). This is a proposed research program, not a peer-reviewed or completed doctoral dissertation. Private source records remain private.
+
 ## Public work
 
 ### [Mozart](https://github.com/joshuagjuarez/mozart)
